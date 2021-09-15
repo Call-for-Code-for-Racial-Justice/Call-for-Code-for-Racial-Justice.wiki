@@ -1,5 +1,6 @@
 _Wanting to find out what's new with our projects and how you can get involved? Read below!_
 
+Join our online Slack community to stay connected: [callforcode.org/slack](callforcode.org/slack)
 
 # September 15th, 2021
 ## 1. [Truth Loop](https://github.com/Call-for-Code-for-Racial-Justice/Truth-Loop)
