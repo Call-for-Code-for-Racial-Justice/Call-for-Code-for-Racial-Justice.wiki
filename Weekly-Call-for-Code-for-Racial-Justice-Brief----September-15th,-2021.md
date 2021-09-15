@@ -27,8 +27,8 @@ Join our online Slack community to stay connected: [callforcode.org/slack](callf
 * Using Watson Language Translator to translate the site into other languages 
 
 ### Issues for you:
-* [Improving website accessibility](ibm.biz/FFVaccess) 
-* [Add link to childcare resources](ibm.biz/FFVChildCare) 
+* [Improving website accessibility](https://github.com/Call-for-Code-for-Racial-Justice/Five-Fifths-Voter/issues/209) 
+* [Add link to childcare resources](https://github.com/Call-for-Code-for-Racial-Justice/Five-Fifths-Voter/issues/207) 
 
 ### Community Requests: 
 * Help us review our new site translations
