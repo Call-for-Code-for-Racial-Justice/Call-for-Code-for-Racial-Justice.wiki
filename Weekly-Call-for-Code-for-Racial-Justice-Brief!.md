@@ -3,15 +3,16 @@ _Wanting to find out what's new with our projects and how you can get involved? 
 Join us on Slack to get plugged into the community - 
 
 ## September 7th, 2021
-1. Truth Loop (an app for viewing legislation and policy and providing feedback):
+1. [Truth Loop](https://github.com/Call-for-Code-for-Racial-Justice/Truth-Loop)
+
 > Updates
 * Migrating to React.js from Vue.js. 
 * Updates to privacy notice and policy table
 * 4 merged PRs last week!
 Channel: 
-Join us here: #racial-justice-truth-loop to see how you can help and https://github.com/Call-for-Code-for-Racial-Justice/Truth-Loop, ALL skills welcome!
+Join us here: [#racial-justice-truth-loop](https://callforcode.slack.com/archives/C01CUD71V0S) to see how you can help and https://github.com/Call-for-Code-for-Racial-Justice/Truth-Loop, ALL skills welcome!
 
-2. Open Sentencing (an app for public defenders to understand racial disparities in sentencing):
+2. Open Sentencing
 > Updates:
 * Updating UI
 * Moving authentication to back-end
