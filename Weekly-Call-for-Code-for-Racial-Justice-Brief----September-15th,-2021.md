@@ -29,8 +29,14 @@ _Wanting to find out what's new with our projects and how you can get involved? 
 * Help us review our new site translations
 
 
-## 4. TakeTwo
-> Updates:
+## 4. [TakeTwo](https://github.com/Call-for-Code-for-Racial-Justice/TakeTwo)
+### Updates:
 * Community Kickoff meeting, Friday September 17th, 
 - Sign up on Github [here](https://github.com/Call-for-Code-for-Racial-Justice/TakeTwo/issues/14) or sign up in Slack
+
+
+## 5. [Incident Accuracy Reporting System](https://github.com/Call-for-Code-for-Racial-Justice/Incident-Accuracy-Reporting-System)
+### Updates:
+* Roadmap updated, see projects and open issues [here](https://github.com/orgs/Call-for-Code-for-Racial-Justice/projects/7)
+- Kick off community meeting coming soon. 
 
