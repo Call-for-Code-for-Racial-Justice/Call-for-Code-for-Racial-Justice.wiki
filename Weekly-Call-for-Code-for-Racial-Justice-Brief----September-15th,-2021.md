@@ -13,7 +13,7 @@ _Wanting to find out what's new with our projects and how you can get involved? 
 ### Updates:
 * UI updates complete
 * Weekly meeting, Fridays at 1 pm EST/ 5 pm GMT: Sign up on Github [here](https://github.com/Call-for-Code-for-Racial-Justice/Open-Sentencing/issues/30) or in Slack. 
-* Full list of updates here: 
+* Full list of sprint updates [here](https://github.com/Call-for-Code-for-Racial-Justice/Open-Sentencing/issues/26): 
 ### Community Requests:
 * We're planning to update our documentation, if you'd like to help give feedback add your name in Slack or comment [here](https://github.com/Call-for-Code-for-Racial-Justice/Open-Sentencing/issues/27)
 ### Issues to watch:
