@@ -8,8 +8,6 @@ _Wanting to find out what's new with our projects and how you can get involved? 
 * Migrating to React.js from Vue.js. 
 * Updates to privacy notice and policy table
 * 4 merged PRs last week!
-Channel: 
-Join us here: [#racial-justice-truth-loop](https://callforcode.slack.com/archives/C01CUD71V0S) to see how you can help and https://github.com/Call-for-Code-for-Racial-Justice/Truth-Loop, ALL skills welcome!
 
 ## 2. Open Sentencing
 > Updates:
