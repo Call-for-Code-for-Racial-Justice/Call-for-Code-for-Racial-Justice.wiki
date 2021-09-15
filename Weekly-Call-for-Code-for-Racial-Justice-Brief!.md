@@ -1,8 +1,8 @@
 _Wanting to find out what's new with our projects and how you can get involved? Read below!_
 
 
-## September 7th, 2021
-1. [Truth Loop](https://github.com/Call-for-Code-for-Racial-Justice/Truth-Loop)
+# September 7th, 2021
+## 1. [Truth Loop](https://github.com/Call-for-Code-for-Racial-Justice/Truth-Loop)
 
 > Updates
 * Migrating to React.js from Vue.js. 
@@ -11,7 +11,7 @@ _Wanting to find out what's new with our projects and how you can get involved? 
 Channel: 
 Join us here: [#racial-justice-truth-loop](https://callforcode.slack.com/archives/C01CUD71V0S) to see how you can help and https://github.com/Call-for-Code-for-Racial-Justice/Truth-Loop, ALL skills welcome!
 
-2. Open Sentencing
+## 2. Open Sentencing
 > Updates:
 * Updating UI
 * Moving authentication to back-end
@@ -22,8 +22,8 @@ Join us here: [#racial-justice-truth-loop](https://callforcode.slack.com/archive
 * We're planning to update our documentation, if you'd like to help give feedback add your name here: https://callforcode.slack.com/archives/C01DJ8J1QP2/p1631022131013100
 * Weekly meeting, Fridays at 1 pm EST/ 5 pm GMT
 
-3. Five Fifths Voter (a site to inform and equip voters with all the information they need to exercise their right to vote each election):
+## 3. Five Fifths Voter
 > Updates:
 * Using Watson Language Translator to translate the site into other languages - https://www.fivefifthsvoter.com/#/
 * Join us here #racial-justice-five-fifths-voter ALL skills welcome!
-Community Requests: Reviews of our new site translations, 
+> Community Requests: Reviews of our new site translations, 
