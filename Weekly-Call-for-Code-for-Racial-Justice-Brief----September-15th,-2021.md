@@ -26,6 +26,10 @@ Join our online Slack community to stay connected: [callforcode.org/slack](callf
 ### Updates:
 * Using Watson Language Translator to translate the site into other languages 
 
+### Issues for you:
+* [Improving website accessibility](ibm.biz/FFVaccess) 
+* [Add link to childcare resources](ibm.biz/FFVChildCare) 
+
 ### Community Requests: 
 * Help us review our new site translations
 
