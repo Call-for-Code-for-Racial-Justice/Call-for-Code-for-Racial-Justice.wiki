@@ -6,7 +6,7 @@ Join our online Slack community to stay connected: [callforcode.org/slack](callf
 ## [Countdown to Hacktoberfest ](ibm.biz/cfcfrjhandbook) 
 Call for Code for Racial Justice will be participating in Hacktoberfest! Join the celebration.  
 * Check out our [handbook](ibm.biz/cfcfrjhandbook) for more information
-* Join the [kickoff event](ibm.biz/hacktoberCC] on October 6th at 5pm EST.
+* Join the [kickoff event](ibm.biz/hacktoberCC) on October 6th at 5pm EST.
 * Check out our repositories to see issues you can contribute to for Hacktoberfest (labeled 'hacktoberfest')
 
 
