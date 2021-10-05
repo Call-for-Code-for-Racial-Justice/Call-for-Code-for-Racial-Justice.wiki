@@ -15,7 +15,7 @@ Call for Code for Racial Justice is participating in Hacktoberfest! Join us!
 ### Updates:
 * We are very proud to announce the deployment of Five Fifths Voter to YMCA of Metropolitan LA today! This deployment allows us to reach more communities directly who require resources and information to help them along their voting journey. Read the IBM and YMCA of Metropolitan announcement [here](https://newsroom.ibm.com/2021-10-5-IBM-and-YMCA-of-Metropolitan-Los-Angeles-Collaborate-to-Empower-and-Inform-Voters-with-New-Tech-Solution-for-Underrepresented-Communities). 
 
-* See all the work that went into it - Check[here](https://github.com/Call-for-Code-for-Racial-Justice/Five-Fifths-Voter/pulls?q=is%3Apr+is%3Aclosed) for closed issues.
+* See all the work that went into it - Check [here](https://github.com/Call-for-Code-for-Racial-Justice/Five-Fifths-Voter/pulls?q=is%3Apr+is%3Aclosed) for closed issues.
 
 
 ## 2. [Truth Loop](https://github.com/Call-for-Code-for-Racial-Justice/Truth-Loop)
