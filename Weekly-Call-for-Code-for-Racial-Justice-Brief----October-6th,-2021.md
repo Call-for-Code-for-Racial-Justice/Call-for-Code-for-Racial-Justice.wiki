@@ -17,24 +17,26 @@ Call for Code for Racial Justice is participating in Hacktoberfest! Join us!
 
 * See all the work that went into it - Check [here](https://github.com/Call-for-Code-for-Racial-Justice/Five-Fifths-Voter/pulls?q=is%3Apr+is%3Aclosed) for closed issues.
 
+## 2. [OpenShift.TV mini-series](https://www.youtube.com/watch?v=ikOVOeOjXDg&list=PLaR6Rq6Z4IqfqYB0hMWVOvikepHWF1UCm) 
+* We have just completed our OpenShift.TV mini-series! You can check out all of our videos in the playlist above. 
 
-## 2. [Truth Loop](https://github.com/Call-for-Code-for-Racial-Justice/Truth-Loop)
+## 3. [Truth Loop](https://github.com/Call-for-Code-for-Racial-Justice/Truth-Loop)
 ### Updates
 * Next Community meeting Friday October 15
 * OpenShift.TV event replay [here](https://www.youtube.com/watch?v=m63Ohpkvc98) 
 * Are you a React developer/enthusiast? Join our efforts as we migrate to React from Vue.js
 
-## 3. [TakeTwo](https://github.com/Call-for-Code-for-Racial-Justice/TakeTwo)
+## 4. [TakeTwo](https://github.com/Call-for-Code-for-Racial-Justice/TakeTwo)
 ### Updates:
 * Awesome OpenShift.TV event on September 28th. [Watch here](https://www.youtube.com/watch?v=w6klELEQMQw). 
 
  
-## 4. [Fair Change](https://github.com/Call-for-Code-for-Racial-Justice/FairChange)
+## 5. [Fair Change](https://github.com/Call-for-Code-for-Racial-Justice/FairChange)
 ### Updates:
 * Roadmap updated, see projects and open issues [here](https://github.com/orgs/Call-for-Code-for-Racial-Justice/projects/10)
 
 
-## 5. [Open Sentencing](https://github.com/Call-for-Code-for-Racial-Justice/Open-Sentencing)
+## 6. [Open Sentencing](https://github.com/Call-for-Code-for-Racial-Justice/Open-Sentencing)
 ### Updates:
 
 * Weekly meeting, Fridays at 1 pm EST/ 5 pm GMT: Sign up on Github [here](https://github.com/Call-for-Code-for-Racial-Justice/Open-Sentencing/issues/30) or in Slack. 
@@ -44,8 +46,7 @@ Call for Code for Racial Justice is participating in Hacktoberfest! Join us!
 * We're planning to update our documentation, if you'd like to help give feedback add your name in Slack or comment [here](https://github.com/Call-for-Code-for-Racial-Justice/Open-Sentencing/issues/27)
 
 
-
-## 6. [Incident Accuracy Reporting System](https://github.com/Call-for-Code-for-Racial-Justice/Incident-Accuracy-Reporting-System)
+## 7. [Incident Accuracy Reporting System](https://github.com/Call-for-Code-for-Racial-Justice/Incident-Accuracy-Reporting-System)
 ### Updates:
 * Roadmap updated, see projects and open issues [here](https://github.com/orgs/Call-for-Code-for-Racial-Justice/projects/7)
 - Kick off community meeting coming soon. 
